@@ -2,10 +2,10 @@
 
 ## 👤 Identificação
 - **Nome:** 
-Cauã Mendes
-Fábio Henrique Zanini Ferreira
-Gabriel Ferreira de Souza 
-Lucas Henrique Miranda 
+- Cauã Mendes
+- Fábio Henrique Zanini Ferreira
+- Gabriel Ferreira de Souza 
+- Lucas Henrique Miranda 
 
 - **Curso:** [ADS] Analise e Desenvolvimento de Sistemas
 
