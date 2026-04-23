@@ -1,7 +1,12 @@
 # 🌍 EcoMonitor - Blazor Lista 12
 
 ## 👤 Identificação
-- **Nome:** Gabriel Ferreira de Souza, Lucas Henrique Miranda, Fábio Henrique Zanini Ferreira, Cauã Mendes
+- **Nome:** 
+Cauã Mendes
+Fábio Henrique Zanini Ferreira
+Gabriel Ferreira de Souza 
+Lucas Henrique Miranda 
+
 - **Curso:** [ADS] Analise e Desenvolvimento de Sistemas
 
 ---
@@ -21,7 +26,7 @@ Esta aplicação Blazor monitora ações sustentáveis, utilizando componentes r
 Para rodar o projeto via terminal:
 
 1. **Acesse a pasta:** `cd una-blazor-lista12`
-2. **Execute o comando:** `dotnet watch run`
+2. **Execute o comando:** `dotnet run --launch-profile https`
 3. **Acesse no navegador:** `https://localhost:5001` (ou a porta indicada no terminal).
 
 ---
